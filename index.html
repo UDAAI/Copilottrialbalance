@@ -4,29 +4,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
 <title>ConsolIQ — Mapping Copilot</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&display=swap" rel="stylesheet">
+<style>html,body{background:#0d0f14;color:#e2e6f3;}</style>
 <style>
-  :root {
-    --bg: #0d0f14;
-    --surface: #13161e;
-    --surface2: #1a1e2a;
-    --border: #232736;
-    --border2: #2e3348;
-    --accent: #4fffb0;
-    --accent2: #3de0ff;
-    --warn: #ffb347;
-    --danger: #ff5c7a;
-    --muted: #5a607a;
-    --text: #e2e6f3;
-    --text2: #9099b8;
-    --radius: 8px;
-  }
+  @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&display=swap');
+
+:root {
+–font-mono: ‘DM Mono’, ui-monospace, ‘Cascadia Code’, ‘Source Code Pro’, Menlo, Consolas, monospace;
+–font-serif: ‘Fraunces’, Georgia, ‘Times New Roman’, serif;
+–bg: #0d0f14;
+–surface: #13161e;
+–surface2: #1a1e2a;
+–border: #232736;
+–border2: #2e3348;
+–accent: #4fffb0;
+–accent2: #3de0ff;
+–warn: #ffb347;
+–danger: #ff5c7a;
+–muted: #5a607a;
+–text: #e2e6f3;
+–text2: #9099b8;
+–radius: 8px;
+}
 
 - { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
-font-family: ‘DM Mono’, monospace;
+font-family: var(–font-mono);
 background: var(–bg);
 color: var(–text);
 min-height: 100vh;
@@ -53,7 +58,7 @@ padding: 24px 20px 20px;
 border-bottom: 1px solid var(–border);
 }
 .logo-name {
-font-family: ‘Fraunces’, serif;
+font-family: var(–font-serif);
 font-size: 20px;
 font-weight: 600;
 color: var(–accent);
@@ -117,7 +122,7 @@ border: 1px solid var(–border2);
 color: var(–text);
 padding: 7px 10px;
 border-radius: var(–radius);
-font-family: ‘DM Mono’, monospace;
+font-family: var(–font-mono);
 font-size: 11px;
 cursor: pointer;
 }
@@ -136,7 +141,7 @@ background: var(–surface);
 flex-shrink: 0;
 }
 .topbar-title {
-font-family: ‘Fraunces’, serif;
+font-family: var(–font-serif);
 font-size: 16px;
 font-weight: 300;
 font-style: italic;
@@ -156,7 +161,7 @@ border: 1px solid rgba(79,255,176,0.25);
 padding: 7px 16px;
 border-radius: var(–radius);
 border: none;
-font-family: ‘DM Mono’, monospace;
+font-family: var(–font-mono);
 font-size: 11px;
 cursor: pointer;
 transition: all 0.15s;
@@ -218,7 +223,7 @@ height: 2px;
 .stat-card.muted::before { background: var(–muted); }
 
 .stat-label { font-size: 10px; color: var(–muted); text-transform: uppercase; letter-spacing: 1.5px; }
-.stat-value { font-size: 26px; font-family: ‘Fraunces’, serif; font-weight: 600; margin-top: 4px; line-height: 1; }
+.stat-value { font-size: 26px; font-family: var(–font-serif); font-weight: 600; margin-top: 4px; line-height: 1; }
 .stat-card.green .stat-value { color: var(–accent); }
 .stat-card.blue .stat-value { color: var(–accent2); }
 .stat-card.warn .stat-value { color: var(–warn); }
@@ -272,7 +277,7 @@ border: 1px solid var(–border2);
 color: var(–text);
 padding: 6px 12px;
 border-radius: var(–radius);
-font-family: ‘DM Mono’, monospace;
+font-family: var(–font-mono);
 font-size: 11px;
 }
 .search-input:focus { outline: none; border-color: var(–accent); }
@@ -284,7 +289,7 @@ border-radius: 20px;
 border: 1px solid var(–border2);
 background: transparent;
 color: var(–text2);
-font-family: ‘DM Mono’, monospace;
+font-family: var(–font-mono);
 font-size: 10px;
 cursor: pointer;
 transition: all 0.15s;
@@ -359,7 +364,7 @@ border: 1px solid var(–border2);
 color: var(–text);
 padding: 5px 8px;
 border-radius: var(–radius);
-font-family: ‘DM Mono’, monospace;
+font-family: var(–font-mono);
 font-size: 11px;
 min-width: 180px;
 cursor: pointer;
@@ -512,7 +517,7 @@ border: 1px solid var(–border2);
 color: var(–text);
 padding: 7px 12px;
 border-radius: var(–radius);
-font-family: ‘DM Mono’, monospace;
+font-family: var(–font-mono);
 font-size: 11px;
 resize: none;
 }
@@ -542,7 +547,7 @@ padding: 28px;
 position: relative;
 }
 .modal-title {
-font-family: ‘Fraunces’, serif;
+font-family: var(–font-serif);
 font-size: 18px;
 font-weight: 300;
 font-style: italic;
@@ -565,7 +570,7 @@ border: 1px solid var(–border2);
 color: var(–text);
 padding: 8px 12px;
 border-radius: var(–radius);
-font-family: ‘DM Mono’, monospace;
+font-family: var(–font-mono);
 font-size: 12px;
 }
 .field-input:focus { outline: none; border-color: var(–accent); }
